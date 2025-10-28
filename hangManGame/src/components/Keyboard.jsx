@@ -1,8 +1,8 @@
-import { useEffect } from "react";
-import React from "react";
+import "../styles/Keyboard.css"
 
-/** Keyboard component
+/**
  * shows letters in 3 rows in qwerty format.
+ * @returns Keyboard 
  */
 
 export default function Keyboard(){
